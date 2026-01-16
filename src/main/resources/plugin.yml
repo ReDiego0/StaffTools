@@ -1,0 +1,4 @@
+name: StaffTools
+version: '1.0.0'
+main: org.ReDiego0.staffTools.StaffTools
+api-version: '1.21'
