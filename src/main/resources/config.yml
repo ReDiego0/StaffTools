@@ -1,0 +1,9 @@
+#// -------------------- //
+#// Vanish Configuration //
+#// -------------------- //
+prefix: "&f[&cStaff&aTools&f]"
+strings:
+  enabled: "&aVanish activado."
+  disabled: "&cVanish desactivado."
+  only-players: "&cSolo jugadores pueden ejecutar este comando."
+  dont-have-permission: "&cNo tienes los permisos necesarios."
